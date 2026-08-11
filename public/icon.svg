@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <!-- Static fallback for the dynamic app icon (see src/lib/appIcon.ts):
+       full-bleed rounded square (22.5% radius), diagonal gradient built from
+       the default palette, light top-right → dark bottom-left. The running
+       app swaps this for a data URL rebuilt from the current node colours. -->
+  <defs>
+    <linearGradient id="bg" x1="1024" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5d491"/>
+      <stop offset="0.333" stop-color="#f2b8c6"/>
+      <stop offset="0.667" stop-color="#8a3f6e"/>
+      <stop offset="1" stop-color="#1a1423"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="230.4" fill="url(#bg)"/>
+</svg>

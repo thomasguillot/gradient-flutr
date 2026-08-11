@@ -1,0 +1,18 @@
+# dot-directories (local tooling)
+.*/
+!.github/
+!.well-known/
+
+# dependencies & build
+node_modules/
+dist/
+
+# internal reference material — not for publication
+reference/
+
+# misc
+.DS_Store
+*.local
+
+# internal planning docs — not for publication
+docs/
